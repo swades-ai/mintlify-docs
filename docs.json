@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "OpenMic",
-  "openapi": ["OpenMic.json", "OpenMic-v2.json"],
+  "openapi": ["OpenMic-v2.json", "OpenMic.json"],
   "logo": {
     "dark": "/images/openmic-dark-logo.svg",
     "light": "/images/openmic-light-logo.svg"
@@ -28,7 +28,7 @@
         "groups": [
           {
             "group": "Get Started",
-            "pages": ["introduction"]
+            "pages": ["introduction", "quickstart"]
           },
           {
             "group": "Agents",
@@ -204,7 +204,7 @@
             ]
           },
           {
-            "group": "Legacy",
+            "group": "V1 (Deprecated)",
             "pages": [
               {
                 "group": "Calls",
@@ -320,7 +320,7 @@
         },
         {
           "anchor": "Pricing",
-          "href": "https://www.openmic.ai/pricing",
+          "href": "https://openmic.ai/pricing",
           "icon": "dollar-sign"
         }
       ]
